@@ -73,7 +73,7 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 ## Work by field
 
 207 original repositories on GitHub and GitLab, each with its sources, on [the site](https://korczis.github.io/repositories/);
-forks (250) and mirrors (36) are left out.
+forks (251) and mirrors (36) are left out.
 
 <details>
 <summary>11 fields</summary>
@@ -92,4 +92,4 @@ forks (250) and mirrors (36) are left out.
 
 </details>
 
-<sub>Derived from [site.json](https://korczis.github.io/site.json), data as of 2026-11-30.</sub>
+<sub>Derived from [site.json](https://korczis.github.io/site.json), data as of 2026-12-01.</sub>
