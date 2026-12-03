@@ -34,13 +34,16 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 | [**Majordomus reel**](https://github.com/korczis/majordomus-reel) | A promo reel rendered entirely from code. | HTML | [korczis.github.io/majordomus-reel](https://korczis.github.io/majordomus-reel/) |
 
 <details>
-<summary>8 more featured projects</summary>
+<summary>11 more featured projects</summary>
 
 | Project | What it is | Stack | Live |
 | --- | --- | --- | --- |
 | [**Crisis map**](https://github.com/korczis/crisis-map) | Incident reports, normalised, geocoded and mapped. | Elixir, PostGIS, MCP | [korczis.github.io/crisis-map](https://korczis.github.io/crisis-map/) |
 | [**Catharsis as a Service**](https://github.com/korczis/catharsis-as-a-service) | An emotional state transition endpoint. | HTML | [korczis.github.io/catharsis-as-a-service](https://korczis.github.io/catharsis-as-a-service/) |
 | [**Sonic Playground**](https://github.com/korczis/sonic-playground) | Music that moves you, not algorithmic noise. | Elixir | [korczis.github.io/sonic-playground](https://korczis.github.io/sonic-playground/) |
+| [**Prismatic site**](https://github.com/korczis/prismatic-site) | The public site of an OSINT platform, every page mined from its own source. | Zola, Node.js, Apache ECharts, Alpine.js, Flowbite Pro | [korczis.github.io/prismatic-site](https://korczis.github.io/prismatic-site/) |
+| [**Prismatic Pocket**](https://github.com/korczis/prismatic-flipperzero) | A book on epistemic self-defence, compiled into a Flipper Zero app. | C, Flipper Zero, Python, Apache ECharts | [korczis.github.io/prismatic-flipperzero](https://korczis.github.io/prismatic-flipperzero/) |
+| [**U Tygra**](https://github.com/korczis/u-tygra) | A pub website with live beer lists, TV signage and a staff admin panel (Czech). | Zola, Alpine.js, Flowbite Pro, Firebase, Playwright | [korczis.github.io/u-tygra](https://korczis.github.io/u-tygra/) |
 | [**Gists search**](https://github.com/korczis/gists-search) | Catalogue, enrichment and search over a mirror of my gists. | Python | [korczis.github.io/gists-search](https://korczis.github.io/gists-search/) |
 | [**json2csv**](https://github.com/korczis/json2csv) | Easy to use tool for converting JSON to CSV. | Ruby |  |
 | [**maze-rs**](https://github.com/korczis/maze-rs) | Mazes for Programmers, in Rust. | Rust | [korczis.github.io/maze-rs](https://korczis.github.io/maze-rs/) |
@@ -78,18 +81,18 @@ forks (251) and mirrors (36) are left out.
 <details>
 <summary>11 fields</summary>
 
-- **[Tools](https://korczis.github.io/projects/tools/)** (63): Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist search.
+- **[Tools](https://korczis.github.io/projects/tools/)** (62): Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist search.
 - **[Data and GIS](https://korczis.github.io/projects/data/)** (49): Catalogues and maps of open data: geodata sources, incident reports geocoded and served from one registry.
 - **[Learning and experiments](https://korczis.github.io/projects/learning/)** (21): Learning materials, katas and experiments across many languages: the sketches that came before the projects.
 - **[Systems and infrastructure](https://korczis.github.io/projects/systems/)** (17): Servers, clusters and the plumbing beneath software: immutable hosts, packet processing, embedded boards and deployment.
 - **[Web](https://korczis.github.io/projects/web/)** (15): Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends.
-- **[Science and visualisation](https://korczis.github.io/projects/science/)** (13): Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured.
+- **[Science and visualisation](https://korczis.github.io/projects/science/)** (12): Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured.
 - **[Media and art](https://korczis.github.io/projects/media/)** (8): Work made from code: a promo reel rendered end to end, a music blog, and a digital artifact or two.
+- **[Knowledge](https://korczis.github.io/projects/knowledge/)** (6): Knowledge bases you can check: cross-linked taxonomies with their sources, built as books, sites and graphs.
+- **[Security and OSINT](https://korczis.github.io/projects/security/)** (6): Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them.
 - **[Libraries](https://korczis.github.io/projects/libraries/)** (6): Reusable building blocks for other programs: clients, bindings, validators, parsers and framework extensions, mostly Elixir and Rust.
 - **[AI engineering](https://korczis.github.io/projects/ai/)** (5): Supervision for AI coding agents: one policy for every tool, scoped tasks, and work that lands only when it is proven.
-- **[Knowledge](https://korczis.github.io/projects/knowledge/)** (5): Knowledge bases you can check: cross-linked taxonomies with their sources, built as books, sites and graphs.
-- **[Security and OSINT](https://korczis.github.io/projects/security/)** (5): Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them.
 
 </details>
 
-<sub>Derived from [site.json](https://korczis.github.io/site.json), data as of 2026-12-01.</sub>
+<sub>Derived from [site.json](https://korczis.github.io/site.json), data as of 2026-12-03.</sub>
