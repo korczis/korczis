@@ -28,16 +28,17 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 | --- | --- | --- | --- |
 | [**Majordomus**](https://github.com/korczis/prismatic-majordomus) | AI agents say the work is done; Majordomus makes them prove it. | Rust, MCP, Zola | [majordomus.dev](https://majordomus.dev) |
 | [**Oscilla**](https://github.com/korczis/oscilla) | A zero-install acoustic laboratory in the browser. | JavaScript, Web Audio | [korczis.github.io/oscilla](https://korczis.github.io/oscilla/) |
+| [**Prismatic BoxER**](https://github.com/korczis/prismatic-boxer) | Turn on the camera; push-ups, arm circles and punches are counted and diagnosed. | TypeScript, MediaPipe, Rust, WebAssembly, p5.js, Apache ECharts, Alpine.js, Flowbite Pro | [korczis.github.io/prismatic-boxer](https://korczis.github.io/prismatic-boxer/) |
 | [**algoglyph**](https://github.com/korczis/algoglyph) | Algorithms and physics drawn as glyphs. | TypeScript, p5.js, Apache ECharts, Alpine.js, Flowbite Pro | [korczis.github.io/algoglyph](https://korczis.github.io/algoglyph/) |
 | [**Kompendium**](https://github.com/korczis/kompendium-epistemicke-anihilace) | A defensive taxonomy of epistemic and cognitive manipulation (Czech). | Zola, Cytoscape.js, Apache ECharts, Alpine.js, Flowbite Pro | [korczis.github.io/kompendium-epistemicke-anihilace](https://korczis.github.io/kompendium-epistemicke-anihilace/) |
 | [**Data Atlas**](https://github.com/korczis/data-atlas) | A searchable catalogue of GIS and geodata sources (Czech). | Python | [korczis.github.io/data-atlas](https://korczis.github.io/data-atlas/) |
-| [**Majordomus reel**](https://github.com/korczis/majordomus-reel) | A promo reel rendered entirely from code. | HTML | [korczis.github.io/majordomus-reel](https://korczis.github.io/majordomus-reel/) |
 
 <details>
-<summary>11 more featured projects</summary>
+<summary>12 more featured projects</summary>
 
 | Project | What it is | Stack | Live |
 | --- | --- | --- | --- |
+| [**Majordomus reel**](https://github.com/korczis/majordomus-reel) | A promo reel rendered entirely from code. | HTML | [korczis.github.io/majordomus-reel](https://korczis.github.io/majordomus-reel/) |
 | [**Crisis map**](https://github.com/korczis/crisis-map) | Incident reports, normalised, geocoded and mapped. | Elixir, PostGIS, MCP | [korczis.github.io/crisis-map](https://korczis.github.io/crisis-map/) |
 | [**Catharsis as a Service**](https://github.com/korczis/catharsis-as-a-service) | An emotional state transition endpoint. | HTML | [korczis.github.io/catharsis-as-a-service](https://korczis.github.io/catharsis-as-a-service/) |
 | [**Sonic Playground**](https://github.com/korczis/sonic-playground) | Music that moves you, not algorithmic noise. | Elixir | [korczis.github.io/sonic-playground](https://korczis.github.io/sonic-playground/) |
@@ -75,7 +76,7 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 
 ## Work by field
 
-207 original repositories on GitHub and GitLab, each with its sources, on [the site](https://korczis.github.io/repositories/);
+208 original repositories on GitHub and GitLab, each with its sources, on [the site](https://korczis.github.io/repositories/);
 forks (251) and mirrors (36) are left out.
 
 <details>
@@ -86,7 +87,7 @@ forks (251) and mirrors (36) are left out.
 - **[Learning and experiments](https://korczis.github.io/projects/learning/)** (21): Learning materials, katas and experiments across many languages: the sketches that came before the projects.
 - **[Systems and infrastructure](https://korczis.github.io/projects/systems/)** (17): Servers, clusters and the plumbing beneath software: immutable hosts, packet processing, embedded boards and deployment.
 - **[Web](https://korczis.github.io/projects/web/)** (15): Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends.
-- **[Science and visualisation](https://korczis.github.io/projects/science/)** (12): Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured.
+- **[Science and visualisation](https://korczis.github.io/projects/science/)** (13): Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured.
 - **[Media and art](https://korczis.github.io/projects/media/)** (8): Work made from code: a promo reel rendered end to end, a music blog, and a digital artifact or two.
 - **[Knowledge](https://korczis.github.io/projects/knowledge/)** (6): Knowledge bases you can check: cross-linked taxonomies with their sources, built as books, sites and graphs.
 - **[Security and OSINT](https://korczis.github.io/projects/security/)** (6): Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them.
@@ -95,4 +96,4 @@ forks (251) and mirrors (36) are left out.
 
 </details>
 
-<sub>Derived from [site.json](https://korczis.github.io/site.json), data as of 2026-12-04.</sub>
+<sub>Derived from [site.json](https://korczis.github.io/site.json), data as of 2026-12-06.</sub>
