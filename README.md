@@ -34,12 +34,13 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 | [**Kompendium**](https://github.com/korczis/kompendium-epistemicke-anihilace) | A defensive taxonomy of epistemic and cognitive manipulation (Czech). | Zola, Cytoscape.js, Apache ECharts, Alpine.js, Flowbite Pro | [korczis.github.io/kompendium-epistemicke-anihilace](https://korczis.github.io/kompendium-epistemicke-anihilace/) |
 
 <details>
-<summary>14 more featured projects</summary>
+<summary>15 more featured projects</summary>
 
 | Project | What it is | Stack | Live |
 | --- | --- | --- | --- |
 | [**Data Atlas**](https://github.com/korczis/data-atlas) | A searchable catalogue of GIS and geodata sources (Czech). | Python | [korczis.github.io/data-atlas](https://korczis.github.io/data-atlas/) |
 | [**Majordomus reel**](https://github.com/korczis/majordomus-reel) | A promo reel rendered entirely from code. | HTML | [korczis.github.io/majordomus-reel](https://korczis.github.io/majordomus-reel/) |
+| [**homenet**](https://github.com/korczis/homenet-public) | A home and lab network generated from one inventory, published pseudonymised. | Next.js, React, ECharts, MCP | [korczis.github.io/homenet-public](https://korczis.github.io/homenet-public/) |
 | [**Crisis map**](https://github.com/korczis/crisis-map) | Incident reports, normalised, geocoded and mapped. | Elixir, PostGIS, MCP | [korczis.github.io/crisis-map](https://korczis.github.io/crisis-map/) |
 | [**Catharsis as a Service**](https://github.com/korczis/catharsis-as-a-service) | An emotional state transition endpoint. | HTML | [korczis.github.io/catharsis-as-a-service](https://korczis.github.io/catharsis-as-a-service/) |
 | [**Sonic Playground**](https://github.com/korczis/sonic-playground) | Music that moves you, not algorithmic noise. | Elixir | [korczis.github.io/sonic-playground](https://korczis.github.io/sonic-playground/) |
@@ -85,9 +86,9 @@ forks (251) and mirrors (36) are left out.
 <summary>11 fields</summary>
 
 - **[Tools](https://korczis.github.io/projects/tools/)** (62): Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist search.
-- **[Data and GIS](https://korczis.github.io/projects/data/)** (50): Catalogues and maps of open data: geodata sources, incident reports geocoded and served from one registry.
+- **[Data and GIS](https://korczis.github.io/projects/data/)** (49): Catalogues and maps of open data: geodata sources, incident reports geocoded and served from one registry.
 - **[Learning and experiments](https://korczis.github.io/projects/learning/)** (21): Learning materials, katas and experiments across many languages: the sketches that came before the projects.
-- **[Systems and infrastructure](https://korczis.github.io/projects/systems/)** (17): Servers, clusters and the plumbing beneath software: immutable hosts, packet processing, embedded boards and deployment.
+- **[Systems and infrastructure](https://korczis.github.io/projects/systems/)** (18): Servers, clusters and the plumbing beneath software: immutable hosts, packet processing, embedded boards and deployment.
 - **[Web](https://korczis.github.io/projects/web/)** (15): Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends.
 - **[Science and visualisation](https://korczis.github.io/projects/science/)** (14): Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured.
 - **[Media and art](https://korczis.github.io/projects/media/)** (8): Work made from code: a promo reel rendered end to end, a music blog, and a digital artifact or two.
@@ -98,4 +99,4 @@ forks (251) and mirrors (36) are left out.
 
 </details>
 
-<sub>Derived from [site.json](https://korczis.github.io/site.json), data as of 2026-12-15.</sub>
+<sub>Derived from [site.json](https://korczis.github.io/site.json), data as of 2026-12-16.</sub>
