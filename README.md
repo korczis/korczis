@@ -20,7 +20,7 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 - Backend and distributed systems: Elixir, OTP, Phoenix, Rust, PostgreSQL
 - Fractional CTO and technical due diligence: data, OSINT, M&A
 
-[Services](https://korczis.github.io/services/) · [Case studies](https://korczis.github.io/cases/) · [Skills](https://korczis.github.io/skills/)
+[Services: due diligence, M&A, investigation, forensics](https://korczis.github.io/services/) · [Case studies: due diligence, AI and data](https://korczis.github.io/cases/) · [Skills behind the services, each with its evidence](https://korczis.github.io/skills/)
 
 ## Featured work
 
@@ -34,7 +34,7 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 | [**Kompendium**](https://github.com/korczis/kompendium-epistemicke-anihilace) | A defensive taxonomy of epistemic and cognitive manipulation (Czech). | Zola, Cytoscape.js, Apache ECharts, Alpine.js, Flowbite Pro | [korczis.github.io/kompendium-epistemicke-anihilace](https://korczis.github.io/kompendium-epistemicke-anihilace/) |
 
 <details>
-<summary>16 more featured projects</summary>
+<summary>15 more featured projects</summary>
 
 | Project | What it is | Stack | Live |
 | --- | --- | --- | --- |
@@ -49,7 +49,6 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 | [**Grand Finale**](https://github.com/korczis/grand-finale) | Actions you authorize in advance, run after loss of contact, simulated end to end. | Rust, Rhai, WebAssembly, Zola | [korczis.github.io/grand-finale/en](https://korczis.github.io/grand-finale/en/) |
 | [**Prismatic Pocket**](https://github.com/korczis/prismatic-flipperzero) | A book on epistemic self-defence, compiled into a Flipper Zero app. | C, Flipper Zero, Python, Apache ECharts | [korczis.github.io/prismatic-flipperzero](https://korczis.github.io/prismatic-flipperzero/) |
 | [**U Tygra**](https://github.com/korczis/u-tygra) | A pub website with live beer lists, TV signage and a staff admin panel (Czech). | Zola, Alpine.js, Flowbite Pro, Firebase, Playwright | [korczis.github.io/u-tygra](https://korczis.github.io/u-tygra/) |
-| [**Gists search**](https://github.com/korczis/gists-search) | Catalogue, enrichment and search over a mirror of my gists. | Python | [korczis.github.io/gists-search](https://korczis.github.io/gists-search/) |
 | [**json2csv**](https://github.com/korczis/json2csv) | Easy to use tool for converting JSON to CSV. | Ruby |  |
 | [**maze-rs**](https://github.com/korczis/maze-rs) | Mazes for Programmers, in Rust. | Rust | [korczis.github.io/maze-rs](https://korczis.github.io/maze-rs/) |
 | [**csv2psql**](https://github.com/korczis/csv2psql) | CSV into SQL statements for PostgreSQL. | Ruby, PostgreSQL | [korczis.github.io/csv2psql](https://korczis.github.io/csv2psql/) |
@@ -80,13 +79,13 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 
 ## Work by field
 
-212 original repositories on GitHub and GitLab, each with its sources, on [the site](https://korczis.github.io/repositories/);
+211 original repositories on GitHub and GitLab, each with its sources, on [the site](https://korczis.github.io/repositories/);
 forks (251) and mirrors (36) are left out.
 
 <details>
 <summary>11 fields</summary>
 
-- **[Tools](https://korczis.github.io/projects/tools/)** (62): Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist search.
+- **[Tools](https://korczis.github.io/projects/tools/)** (61): Small, sharp command-line tools and indexes: data conversion, CSV to SQL, gist search.
 - **[Data and GIS](https://korczis.github.io/projects/data/)** (49): Catalogues and maps of open data: geodata sources, incident reports geocoded and served from one registry.
 - **[Learning and experiments](https://korczis.github.io/projects/learning/)** (21): Learning materials, katas and experiments across many languages: the sketches that came before the projects.
 - **[Systems and infrastructure](https://korczis.github.io/projects/systems/)** (18): Servers, clusters and the plumbing beneath software: immutable hosts, packet processing, embedded boards and deployment.
@@ -100,4 +99,4 @@ forks (251) and mirrors (36) are left out.
 
 </details>
 
-<sub>Derived from [site.json](https://korczis.github.io/site.json), data as of 2026-12-17.</sub>
+<sub>Derived from [site.json](https://korczis.github.io/site.json), data as of 2026-12-18.</sub>
