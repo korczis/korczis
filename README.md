@@ -34,19 +34,20 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 | [**Kompendium**](https://github.com/korczis/kompendium-epistemicke-anihilace) | A defensive taxonomy of epistemic and cognitive manipulation (Czech). | Zola, Cytoscape.js, Apache ECharts, Alpine.js, Flowbite Pro | [korczis.github.io/kompendium-epistemicke-anihilace](https://korczis.github.io/kompendium-epistemicke-anihilace/) |
 
 <details>
-<summary>15 more featured projects</summary>
+<summary>16 more featured projects</summary>
 
 | Project | What it is | Stack | Live |
 | --- | --- | --- | --- |
 | [**Data Atlas**](https://github.com/korczis/data-atlas) | A searchable catalogue of GIS and geodata sources (Czech). | Python | [korczis.github.io/data-atlas](https://korczis.github.io/data-atlas/) |
 | [**Majordomus reel**](https://github.com/korczis/majordomus-reel) | A promo reel rendered entirely from code. | HTML | [korczis.github.io/majordomus-reel](https://korczis.github.io/majordomus-reel/) |
 | [**homenet**](https://github.com/korczis/homenet-public) | A home and lab network generated from one inventory, published pseudonymised. | Next.js, React, ECharts, MCP | [korczis.github.io/homenet-public](https://korczis.github.io/homenet-public/) |
+| [**masscan surfaces**](https://github.com/korczis/masscan) | The masscan port scanner, every function typed over HTTP, MCP, WebMCP and GraphQL. | C, Rust, MCP, GraphQL, OpenAPI | [korczis.github.io/masscan](https://korczis.github.io/masscan/) |
 | [**Crisis map**](https://github.com/korczis/crisis-map) | Incident reports, normalised, geocoded and mapped. | Elixir, PostGIS, MCP | [korczis.github.io/crisis-map](https://korczis.github.io/crisis-map/) |
 | [**Catharsis as a Service**](https://github.com/korczis/catharsis-as-a-service) | An emotional state transition endpoint. | HTML | [korczis.github.io/catharsis-as-a-service](https://korczis.github.io/catharsis-as-a-service/) |
 | [**Sonic Playground**](https://github.com/korczis/sonic-playground) | Music that moves you, not algorithmic noise. | Elixir | [korczis.github.io/sonic-playground](https://korczis.github.io/sonic-playground/) |
 | [**Prismatic site**](https://github.com/korczis/prismatic-site) | The public site of an OSINT platform, every page mined from its own source. | Zola, Node.js, Apache ECharts, Alpine.js, Flowbite Pro | [korczis.github.io/prismatic-site](https://korczis.github.io/prismatic-site/) |
 | [**SIG**](https://github.com/korczis/sig) | A receptionist that answers from the projects' own records, every fact with its file. | Rust, WebAssembly, Rhai, MCP | [korczis.github.io/sig](https://korczis.github.io/sig/) |
-| [**Grand Finale**](https://github.com/korczis/grand-finale) | Actions you authorize in advance, run after loss of contact, simulated end to end. | Rust, Rhai, WebAssembly, Zola | [korczis.github.io/grand-finale/en](https://korczis.github.io/grand-finale/en/) |
+| [**Grand Finale**](https://github.com/korczis/grand-finale) | Actions you authorize in advance, run after loss of contact, simulated end to end. | Rust, Rhai, WebAssembly, Zola | [ifever.dev/en](https://ifever.dev/en/) |
 | [**Prismatic Pocket**](https://github.com/korczis/prismatic-flipperzero) | A book on epistemic self-defence, compiled into a Flipper Zero app. | C, Flipper Zero, Python, Apache ECharts | [korczis.github.io/prismatic-flipperzero](https://korczis.github.io/prismatic-flipperzero/) |
 | [**U Tygra**](https://github.com/korczis/u-tygra) | A pub website with live beer lists, TV signage and a staff admin panel (Czech). | Zola, Alpine.js, Flowbite Pro, Firebase, Playwright | [korczis.github.io/u-tygra](https://korczis.github.io/u-tygra/) |
 | [**json2csv**](https://github.com/korczis/json2csv) | Easy to use tool for converting JSON to CSV. | Ruby |  |
@@ -79,8 +80,8 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 
 ## Work by field
 
-211 original repositories on GitHub and GitLab, each with its sources, on [the site](https://korczis.github.io/repositories/);
-forks (251) and mirrors (36) are left out.
+212 original repositories on GitHub and GitLab, each with its sources, on [the site](https://korczis.github.io/repositories/);
+forks (250) and mirrors (36) are left out.
 
 <details>
 <summary>11 fields</summary>
@@ -92,7 +93,7 @@ forks (251) and mirrors (36) are left out.
 - **[Web](https://korczis.github.io/projects/web/)** (15): Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends.
 - **[Science and visualisation](https://korczis.github.io/projects/science/)** (14): Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured.
 - **[Media and art](https://korczis.github.io/projects/media/)** (8): Work made from code: a promo reel rendered end to end, a music blog, and a digital artifact or two.
-- **[Security and OSINT](https://korczis.github.io/projects/security/)** (7): Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them.
+- **[Security and OSINT](https://korczis.github.io/projects/security/)** (8): Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them.
 - **[AI engineering](https://korczis.github.io/projects/ai/)** (6): Supervision for AI coding agents: one policy for every tool, scoped tasks, and work that lands only when it is proven.
 - **[Knowledge](https://korczis.github.io/projects/knowledge/)** (6): Knowledge bases you can check: cross-linked taxonomies with their sources, built as books, sites and graphs.
 - **[Libraries](https://korczis.github.io/projects/libraries/)** (6): Reusable building blocks for other programs: clients, bindings, validators, parsers and framework extensions, mostly Elixir and Rust.
