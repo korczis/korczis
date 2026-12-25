@@ -34,7 +34,7 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 | [**Kompendium**](https://github.com/korczis/kompendium-epistemicke-anihilace) | A defensive taxonomy of epistemic and cognitive manipulation (Czech). | Zola, Cytoscape.js, Apache ECharts, Alpine.js, Flowbite Pro | [korczis.github.io/kompendium-epistemicke-anihilace](https://korczis.github.io/kompendium-epistemicke-anihilace/) |
 
 <details>
-<summary>16 more featured projects</summary>
+<summary>17 more featured projects</summary>
 
 | Project | What it is | Stack | Live |
 | --- | --- | --- | --- |
@@ -50,6 +50,7 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 | [**Grand Finale**](https://github.com/korczis/grand-finale) | Actions you authorize in advance, run after loss of contact, simulated end to end. | Rust, Rhai, WebAssembly, Zola | [ifever.dev/en](https://ifever.dev/en/) |
 | [**Prismatic Pocket**](https://github.com/korczis/prismatic-flipperzero) | A book on epistemic self-defence, compiled into a Flipper Zero app. | C, Flipper Zero, Python, Apache ECharts | [korczis.github.io/prismatic-flipperzero](https://korczis.github.io/prismatic-flipperzero/) |
 | [**U Tygra**](https://github.com/korczis/u-tygra) | A pub website with live beer lists, TV signage and a staff admin panel (Czech). | Zola, Alpine.js, Flowbite Pro, Firebase, Playwright | [korczis.github.io/u-tygra](https://korczis.github.io/u-tygra/) |
+| [**Nette benchmark**](https://github.com/korczis/nette-benchmark) | What rendering a page on every request costs, measured instead of argued. | PHP, Nette, Docker | [korczis.github.io/nette-benchmark](https://korczis.github.io/nette-benchmark/) |
 | [**json2csv**](https://github.com/korczis/json2csv) | Easy to use tool for converting JSON to CSV. | Ruby |  |
 | [**maze-rs**](https://github.com/korczis/maze-rs) | Mazes for Programmers, in Rust. | Rust | [korczis.github.io/maze-rs](https://korczis.github.io/maze-rs/) |
 | [**csv2psql**](https://github.com/korczis/csv2psql) | CSV into SQL statements for PostgreSQL. | Ruby, PostgreSQL | [korczis.github.io/csv2psql](https://korczis.github.io/csv2psql/) |
@@ -80,7 +81,7 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 
 ## Work by field
 
-212 original repositories on GitHub and GitLab, each with its sources, on [the site](https://korczis.github.io/repositories/);
+213 original repositories on GitHub and GitLab, each with its sources, on [the site](https://korczis.github.io/repositories/);
 forks (250) and mirrors (36) are left out.
 
 <details>
@@ -90,7 +91,7 @@ forks (250) and mirrors (36) are left out.
 - **[Data and GIS](https://korczis.github.io/projects/data/)** (49): Catalogues and maps of open data: geodata sources, incident reports geocoded and served from one registry.
 - **[Learning and experiments](https://korczis.github.io/projects/learning/)** (21): Learning materials, katas and experiments across many languages: the sketches that came before the projects.
 - **[Systems and infrastructure](https://korczis.github.io/projects/systems/)** (18): Servers, clusters and the plumbing beneath software: immutable hosts, packet processing, embedded boards and deployment.
-- **[Web](https://korczis.github.io/projects/web/)** (15): Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends.
+- **[Web](https://korczis.github.io/projects/web/)** (16): Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends.
 - **[Science and visualisation](https://korczis.github.io/projects/science/)** (14): Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured.
 - **[Media and art](https://korczis.github.io/projects/media/)** (8): Work made from code: a promo reel rendered end to end, a music blog, and a digital artifact or two.
 - **[Security and OSINT](https://korczis.github.io/projects/security/)** (8): Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them.
@@ -100,4 +101,4 @@ forks (250) and mirrors (36) are left out.
 
 </details>
 
-<sub>Derived from [site.json](https://korczis.github.io/site.json), data as of 2026-12-24.</sub>
+<sub>Derived from [site.json](https://korczis.github.io/site.json), data as of 2026-12-25.</sub>
