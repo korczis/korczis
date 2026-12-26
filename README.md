@@ -81,8 +81,8 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 
 ## Work by field
 
-215 original repositories on GitHub and GitLab, each with its sources, on [the site](https://korczis.github.io/repositories/);
-forks (250) and mirrors (36) are left out.
+214 original repositories on GitHub and GitLab, each with its sources, on [the site](https://korczis.github.io/repositories/);
+forks (250) and mirrors (37) are left out.
 
 <details>
 <summary>11 fields</summary>
@@ -91,7 +91,7 @@ forks (250) and mirrors (36) are left out.
 - **[Data and GIS](https://korczis.github.io/projects/data/)** (49): Catalogues and maps of open data: geodata sources, incident reports geocoded and served from one registry.
 - **[Learning and experiments](https://korczis.github.io/projects/learning/)** (21): Learning materials, katas and experiments across many languages: the sketches that came before the projects.
 - **[Systems and infrastructure](https://korczis.github.io/projects/systems/)** (18): Servers, clusters and the plumbing beneath software: immutable hosts, packet processing, embedded boards and deployment.
-- **[Web](https://korczis.github.io/projects/web/)** (17): Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends.
+- **[Web](https://korczis.github.io/projects/web/)** (16): Websites and web applications: single-page apps, Phoenix and Elm frontends, landing pages and the sites of friends.
 - **[Science and visualisation](https://korczis.github.io/projects/science/)** (14): Honest instruments and drawn algorithms in the browser: acoustics, physics, sorting, mazes, each readout measured.
 - **[Media and art](https://korczis.github.io/projects/media/)** (8): Work made from code: a promo reel rendered end to end, a music blog, and a digital artifact or two.
 - **[Security and OSINT](https://korczis.github.io/projects/security/)** (8): Open-source intelligence, radio and network security research: cases, proofs of concept and the tooling around them.
@@ -101,4 +101,4 @@ forks (250) and mirrors (36) are left out.
 
 </details>
 
-<sub>Derived from [site.json](https://korczis.github.io/site.json), data as of 2026-12-25.</sub>
+<sub>Derived from [site.json](https://korczis.github.io/site.json), data as of 2026-12-26.</sub>
