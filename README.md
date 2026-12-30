@@ -26,35 +26,36 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 
 | Project | What it is | Stack | Live |
 | --- | --- | --- | --- |
-| [**Majordomus**](https://github.com/korczis/prismatic-majordomus) | AI agents say the work is done; Majordomus makes them prove it. | Rust, MCP, Zola | [majordomus.dev](https://majordomus.dev) |
-| [**Oscilla**](https://github.com/korczis/oscilla) | A zero-install acoustic laboratory in the browser. | JavaScript, Web Audio | [korczis.github.io/oscilla](https://korczis.github.io/oscilla/) |
-| [**Prismatic BoxER**](https://github.com/korczis/prismatic-boxer) | Turn on the camera; push-ups, arm circles and punches are counted and diagnosed. | TypeScript, MediaPipe, Rust, WebAssembly, p5.js, Apache ECharts, Alpine.js, Flowbite Pro | [korczis.github.io/prismatic-boxer](https://korczis.github.io/prismatic-boxer/) |
 | [**algoglyph**](https://github.com/korczis/algoglyph) | Algorithms and physics drawn as glyphs. | TypeScript, p5.js, Apache ECharts, Alpine.js, Flowbite Pro | [korczis.github.io/algoglyph](https://korczis.github.io/algoglyph/) |
+| [**Majordomus**](https://github.com/korczis/prismatic-majordomus) | AI agents say the work is done; Majordomus makes them prove it. | Rust, MCP, Zola | [majordomus.dev](https://majordomus.dev) |
+| [**Prismatic BoxER**](https://github.com/korczis/prismatic-boxer) | Turn on the camera; push-ups, arm circles and punches are counted and diagnosed. | TypeScript, MediaPipe, Rust, WebAssembly, p5.js, Apache ECharts, Alpine.js, Flowbite Pro | [korczis.github.io/prismatic-boxer](https://korczis.github.io/prismatic-boxer/) |
+| [**Grand Finale**](https://github.com/korczis/grand-finale) | Actions you authorize in advance, run after loss of contact, simulated end to end. | Rust, Rhai, WebAssembly, Zola | [ifever.dev/en](https://ifever.dev/en/) |
+| [**Oscilla**](https://github.com/korczis/oscilla) | A zero-install acoustic laboratory in the browser. | JavaScript, Web Audio | [korczis.github.io/oscilla](https://korczis.github.io/oscilla/) |
 | [**waveglass**](https://github.com/korczis/waveglass) | A software-defined radio in the browser: WFM, NFM and AM you can hear. | Python, JavaScript, Rust, WebAssembly, Apache ECharts, Flowbite Pro | [korczis.github.io/waveglass](https://korczis.github.io/waveglass/) |
-| [**Kompendium**](https://github.com/korczis/kompendium-epistemicke-anihilace) | A defensive taxonomy of epistemic and cognitive manipulation (Czech). | Zola, Cytoscape.js, Apache ECharts, Alpine.js, Flowbite Pro | [korczis.github.io/kompendium-epistemicke-anihilace](https://korczis.github.io/kompendium-epistemicke-anihilace/) |
 
 <details>
-<summary>17 more featured projects</summary>
+<summary>18 more featured projects</summary>
 
 | Project | What it is | Stack | Live |
 | --- | --- | --- | --- |
 | [**Data Atlas**](https://github.com/korczis/data-atlas) | A searchable catalogue of GIS and geodata sources (Czech). | Python | [korczis.github.io/data-atlas](https://korczis.github.io/data-atlas/) |
 | [**Majordomus reel**](https://github.com/korczis/majordomus-reel) | A promo reel rendered entirely from code. | HTML | [korczis.github.io/majordomus-reel](https://korczis.github.io/majordomus-reel/) |
-| [**homenet**](https://github.com/korczis/homenet-public) | A home and lab network generated from one inventory, published pseudonymised. | Next.js, React, ECharts, MCP | [korczis.github.io/homenet-public](https://korczis.github.io/homenet-public/) |
-| [**masscan surfaces**](https://github.com/korczis/masscan) | The masscan port scanner, every function typed over HTTP, MCP, WebMCP and GraphQL. | C, Rust, MCP, GraphQL, OpenAPI | [korczis.github.io/masscan](https://korczis.github.io/masscan/) |
-| [**Crisis map**](https://github.com/korczis/crisis-map) | Incident reports, normalised, geocoded and mapped. | Elixir, PostGIS, MCP | [korczis.github.io/crisis-map](https://korczis.github.io/crisis-map/) |
-| [**Catharsis as a Service**](https://github.com/korczis/catharsis-as-a-service) | An emotional state transition endpoint. | HTML | [korczis.github.io/catharsis-as-a-service](https://korczis.github.io/catharsis-as-a-service/) |
 | [**Sonic Playground**](https://github.com/korczis/sonic-playground) | Music that moves you, not algorithmic noise. | Elixir | [korczis.github.io/sonic-playground](https://korczis.github.io/sonic-playground/) |
-| [**Prismatic site**](https://github.com/korczis/prismatic-site) | The public site of an OSINT platform, every page mined from its own source. | Zola, Node.js, Apache ECharts, Alpine.js, Flowbite Pro | [korczis.github.io/prismatic-site](https://korczis.github.io/prismatic-site/) |
 | [**SIG**](https://github.com/korczis/sig) | A receptionist that answers from the projects' own records, every fact with its file. | Rust, WebAssembly, Rhai, MCP | [korczis.github.io/sig](https://korczis.github.io/sig/) |
-| [**Grand Finale**](https://github.com/korczis/grand-finale) | Actions you authorize in advance, run after loss of contact, simulated end to end. | Rust, Rhai, WebAssembly, Zola | [ifever.dev/en](https://ifever.dev/en/) |
-| [**Prismatic Pocket**](https://github.com/korczis/prismatic-flipperzero) | A book on epistemic self-defence, compiled into a Flipper Zero app. | C, Flipper Zero, Python, Apache ECharts | [korczis.github.io/prismatic-flipperzero](https://korczis.github.io/prismatic-flipperzero/) |
+| [**Prismatic site**](https://github.com/korczis/prismatic-site) | The public site of an OSINT platform, every page mined from its own source. | Zola, Node.js, Apache ECharts, Alpine.js, Flowbite Pro | [korczis.github.io/prismatic-site](https://korczis.github.io/prismatic-site/) |
 | [**U Tygra**](https://github.com/korczis/u-tygra) | A pub website with live beer lists, TV signage and a staff admin panel (Czech). | Zola, Alpine.js, Flowbite Pro, Firebase, Playwright | [korczis.github.io/u-tygra](https://korczis.github.io/u-tygra/) |
-| [**Nette benchmark**](https://github.com/korczis/nette-benchmark) | What rendering a page on every request costs, measured instead of argued. | PHP, Nette, Docker | [korczis.github.io/nette-benchmark](https://korczis.github.io/nette-benchmark/) |
-| [**json2csv**](https://github.com/korczis/json2csv) | Easy to use tool for converting JSON to CSV. | Ruby |  |
+| [**Crisis map**](https://github.com/korczis/crisis-map) | Incident reports, normalised, geocoded and mapped. | Elixir, PostGIS, MCP | [korczis.github.io/crisis-map](https://korczis.github.io/crisis-map/) |
 | [**maze-rs**](https://github.com/korczis/maze-rs) | Mazes for Programmers, in Rust. | Rust | [korczis.github.io/maze-rs](https://korczis.github.io/maze-rs/) |
+| [**homenet**](https://github.com/korczis/homenet-public) | A home and lab network generated from one inventory, published pseudonymised. | Next.js, React, ECharts, MCP | [korczis.github.io/homenet-public](https://korczis.github.io/homenet-public/) |
+| [**Catharsis as a Service**](https://github.com/korczis/catharsis-as-a-service) | An emotional state transition endpoint. | HTML | [korczis.github.io/catharsis-as-a-service](https://korczis.github.io/catharsis-as-a-service/) |
+| [**Nette benchmark**](https://github.com/korczis/nette-benchmark) | What rendering a page on every request costs, measured instead of argued. | PHP, Nette, Docker | [korczis.github.io/nette-benchmark](https://korczis.github.io/nette-benchmark/) |
 | [**csv2psql**](https://github.com/korczis/csv2psql) | CSV into SQL statements for PostgreSQL. | Ruby, PostgreSQL | [korczis.github.io/csv2psql](https://korczis.github.io/csv2psql/) |
+| [**json2csv**](https://github.com/korczis/json2csv) | Easy to use tool for converting JSON to CSV. | Ruby |  |
 | [**big-png**](https://github.com/korczis/big-png) | The biggest image in the smallest space. | Python |  |
+| [**masscan surfaces**](https://github.com/korczis/masscan) | The masscan port scanner, every function typed over HTTP, MCP, WebMCP and GraphQL. | C, Rust, MCP, GraphQL, OpenAPI | [korczis.github.io/masscan](https://korczis.github.io/masscan/) |
+| [**Kompendium**](https://github.com/korczis/kompendium-epistemicke-anihilace) | A defensive taxonomy of epistemic and cognitive manipulation (Czech). | Zola, Cytoscape.js, Apache ECharts, Alpine.js, Flowbite Pro | [korczis.github.io/kompendium-epistemicke-anihilace](https://korczis.github.io/kompendium-epistemicke-anihilace/) |
+| [**Prismatic Pocket**](https://github.com/korczis/prismatic-flipperzero) | A book on epistemic self-defence, compiled into a Flipper Zero app. | C, Flipper Zero, Python, Apache ECharts | [korczis.github.io/prismatic-flipperzero](https://korczis.github.io/prismatic-flipperzero/) |
+| [**weapon**](https://github.com/korczis/weapon) | A penetration testing tool in Rust whose scan command stays inside the agreed scope. | Rust, Rhai, Cytoscape.js, Alpine.js, Flowbite Pro | [korczis.github.io/weapon](https://korczis.github.io/weapon/) |
 
 </details>
 
