@@ -55,7 +55,7 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 | [**masscan surfaces**](https://github.com/korczis/masscan) | The masscan port scanner, every function typed over HTTP, MCP, WebMCP and GraphQL. | C, Rust, MCP, GraphQL, OpenAPI | [korczis.github.io/masscan](https://korczis.github.io/masscan/) |
 | [**Kompendium**](https://github.com/korczis/kompendium-epistemicke-anihilace) | A defensive taxonomy of epistemic and cognitive manipulation (Czech). | Zola, Cytoscape.js, Apache ECharts, Alpine.js, Flowbite Pro | [korczis.github.io/kompendium-epistemicke-anihilace](https://korczis.github.io/kompendium-epistemicke-anihilace/) |
 | [**Prismatic Pocket**](https://github.com/korczis/prismatic-flipperzero) | A book on epistemic self-defence, compiled into a Flipper Zero app. | C, Flipper Zero, Python, Apache ECharts | [korczis.github.io/prismatic-flipperzero](https://korczis.github.io/prismatic-flipperzero/) |
-| [**weapon**](https://github.com/korczis/weapon) | A penetration testing tool in Rust whose scan command stays inside the agreed scope. | Rust, Rhai, Cytoscape.js, Alpine.js, Flowbite Pro | [korczis.github.io/weapon](https://korczis.github.io/weapon/) |
+| [**weapon**](https://github.com/korczis/weaponized) | A penetration testing tool in Rust whose scan command stays inside the agreed scope. | Rust, Rhai, Cytoscape.js, Alpine.js, Flowbite Pro | [weaponized.dev](https://weaponized.dev/) |
 
 </details>
 
@@ -83,7 +83,7 @@ Software for evidence: AI agents that prove their work, honest instruments in th
 ## Work by field
 
 214 original repositories on GitHub and GitLab, each with its sources, on [the site](https://korczis.github.io/repositories/);
-forks (251) and mirrors (37) are left out.
+forks (252) and mirrors (37) are left out.
 
 <details>
 <summary>11 fields</summary>
