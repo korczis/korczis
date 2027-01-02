@@ -102,4 +102,4 @@ forks (252) and mirrors (37) are left out.
 
 </details>
 
-<sub>Derived from [site.json](https://korczis.github.io/site.json), data as of 2027-01-01.</sub>
+<sub>Derived from [site.json](https://korczis.github.io/site.json), data as of 2027-01-02.</sub>
